@@ -34,8 +34,3 @@ To manually specify the output destination:
 ```
 adl https://archive.org/details/KTVU_20111013_050000_Ten_OClock_News /OUTPUT_DIRECTORY/
 ```
-
-## Known issue
-
-Depending on the video codec and the means of playback, the video may show a visual aberration.
-This might be fixed by adjusting the `ffmpeg` options, or by encoding the clips before they're combined.
